@@ -1,0 +1,70 @@
+
+.scene {
+  position: relative;
+  width: 800px;
+  height: 500px;
+}
+.pacman {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  background-color: #ffe600; 
+  border-radius: 50%;
+  bottom: 50px;
+  left: 50px;
+  animation: walk 4s linear infinite;
+}
+.eye {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  background-color: #1a1a1a;
+  border-radius: 50%;
+  top: 30px;
+  right: 40px;
+}
+@keyframes walk {
+  0%, 45% {
+    left: 50px;
+    transform: scaleX(1); 
+  }
+  50%, 95% {
+    left: 550px;
+    transform: scaleX(-1); 
+  }
+  100% {
+    left: 50px;
+    transform: scaleX(1); 
+  }
+}
+.cherry {
+  position: absolute;
+  top: 100px;
+  right: 150px;
+  width: 120px;
+  height: 120px;
+  animation: float 3s ease-in-out infinite;
+}
+.berry {
+  position: absolute;
+  width: 55px;
+  height: 55px;
+  background-color: #940d03; 
+  border-radius: 50%;
+}
+.berry.left {
+  left: 0;
+  top: 60px;
+}
+.berry.right {
+  right: 0;
+  top: 70px;
+}
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px); 
+  }
+}
